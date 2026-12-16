@@ -1,4 +1,4 @@
-FROM golang:1.27-alpine3.23 AS build
+FROM golang:1.27-alpine3.24 AS build
 
 RUN apk add --no-cache make \
     && apk cache clean
