@@ -40,7 +40,7 @@ jobs:
       - name: Setup Go
         uses: actions/setup-go@v7
         with:
-          go-version: "^1.26.0"
+          go-version: "^1.27.5"
           # On-demand build off the deploy path; skip the module cache so a poisoned
           # go.mod/go.sum can't corrupt builds via a restored cache.
           cache: false
