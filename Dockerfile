@@ -15,7 +15,7 @@ COPY . .
 ARG VERSION=DEV
 RUN make prod VERSION=$VERSION
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 WORKDIR /mailbear
 
